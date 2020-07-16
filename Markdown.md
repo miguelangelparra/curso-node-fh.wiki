@@ -40,3 +40,8 @@ este es un texto con una **negrita** dentro
 |---|---|---|
 |hola|mundo|como|
 |estas|ayer|fui|
+
+## Enlaces utiles
+https://docs.github.com/en/github/building-a-strong-community/documenting-your-project-with-wikis
+https://markdown.es/sintaxis-markdown/
+https://youtu.be/y6XdzBNC0_0
